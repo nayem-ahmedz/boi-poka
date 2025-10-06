@@ -1,10 +1,17 @@
+import { Outlet } from 'react-router'
 import './App.css'
+import Footer from './components/footer/Footer'
+import Header from './components/header/Header'
 
 function App() {
 
   return (
     <>
-      <h1>Welcome to Boi Poka</h1>
+      <Header />
+      <main className='max-w-7xl mx-auto'>
+        <Outlet />
+      </main>
+      <Footer />
     </>
   )
 }
