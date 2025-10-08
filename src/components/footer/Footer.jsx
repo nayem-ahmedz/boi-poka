@@ -2,7 +2,7 @@ import { NavLink } from 'react-router';
 
 export default function Footer() {
     return (
-        <footer className="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10">
+        <footer className="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10 mt-20">
             <nav className="grid grid-flow-col gap-4">
                 <NavLink to='/about-us' className="link link-hover">About us</NavLink>
                 <NavLink to='/contact' className="link link-hover">Contact</NavLink>
